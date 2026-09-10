@@ -11,9 +11,7 @@ I am Weiqi (William) Lu, a fourth-year Ph.D. candidate in [CASTLE (Code AnalysiS
 
 My research focuses on **software engineering**, particularly the **algorithmic search, pattern recognition, and anomaly detection in data analytics systems**. I am interested in combining mathematical modeling, theory and algorithms, and engineering practice to improve the quality and reliability of data-driven systems. Additionally, I enjoy exploring mathematics and machine learning, with a specific interest in artificial intelligence for software engineering (**AI4SE**) and large language models for software engineering (**LLM4SE**).
 
-I am also drawn to **data structures and algorithms** and their engineering implementation. I have solved **1,480+ problems** on [LeetCode](https://leetcode.com/u/luwilam29/) in C++ and Python, including **230+ hard problems**, with a global rank under **8,200**. Recently, I achieved an all-kill (AK) in a LeetCode weekly contest, ranking **837** (top **2%**). Despite having no prior competitive programming background, I placed **10th at HKUST** and **17th regionally** in the 2026 Hong Kong Joint Collegiate Programming Contest (HKJCPC).
-
-Beyond research, I enjoy listening to music, playing acoustic guitar, photography, jogging, hiking, and [playing video games](https://steamcommunity.com/profiles/76561199088386732).
+I am also drawn to **data structures and algorithms** and their engineering implementation. I have solved **1,480+ problems** on [LeetCode](https://leetcode.com/u/luwilam29/) in C++ and Python, including **230+ hard problems**, with a global rank under **8,200**. Recently, I achieved an all-kill (AK) in a LeetCode weekly contest, ranking **837** (top **2%**). Beyond research, I enjoy listening to music, playing acoustic guitar, photography, jogging, hiking, and [playing video games](https://steamcommunity.com/profiles/76561199088386732).
 
 ## Publications
 
