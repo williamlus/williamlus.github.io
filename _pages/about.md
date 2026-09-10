@@ -23,19 +23,6 @@ I am also drawn to **data structures and algorithms** and their engineering impl
 {% endfor %}
 </ul>
 
-## Projects
-
-* **Automated Testing of Data Visualization Libraries** | [arXiv](https://arxiv.org/abs/2607.12363)  
-  Engineered VIZDETOUR, an automated testing framework for stateful systems driven by novel endpoint-preserving mutations and automated visual oracles. Evaluated the framework across major visualization libraries (matplotlib, bokeh, and plotly) to expose deep state-management vulnerabilities. Discovered 47 previously unknown bugs, of which 39 were confirmed and 18 were fixed.
-* **Uncovering Causal Relationships in Co-location Patterns** | [UROP Proceedings 2021-22](https://ebookshelf.ust.hk/flippingbook/G22866/138/) | [Short Paper](https://dl.acm.org/doi/abs/10.1145/3589132.3628373)  
-  Proposed a scalable framework for mining causal relationships among co-location patterns using Granger causality. Designed an algorithm that approximates direct causes from Granger causes using unique causal information, addressing limited use of temporal information in prior causal-mining models. Evaluated the approach on real-world datasets.
-* **Language-Guided Dense Prediction for Scene Understanding** | [UROP Proceedings 2022-23](https://ebookshelf.ust.hk/flippingbook/G23142/138/)  
-  Proposed OpenCLIP, a CLIP-guided approach for open-world semantic segmentation, to recognize novel classes without pixel-level annotations. Addressed the class bias of incremental learning by leveraging the semantic representations of CLIP image and text encoders.
-* **JoJo Manga Style Transfer Model** | [Report](https://williamlus.github.io/files/COMP4471_Final_Report.pdf) | [Demo](https://williamlus.github.io/COMP4471/index.html)  
-  Engineered and trained a generative image-to-image translation model using CartoonGAN to stylize real-world video frames into the distinctive high-contrast art style of JoJo's Bizarre Adventure. Preprocessed and aligned 18,000+ CelebA human face photos with 4,000 face-cropped anime frames, applying Canny edge-detection and Gaussian smoothing for edge-promoting adversarial loss.
-* **Multiplayer Dou Dizhu (Landlord) Game** | [GitHub](https://github.com/williamlus/COMP2012H_Project)  
-  Architected a full-stack, multi-player Dou Dizhu game in C++ using Qt, featuring integrated GUI elements, automated AI players, and real-time multiplayer support via TCP sockets. Implemented rule-based AI heuristics for strategic hand evaluation, alongside an event-driven user interface complete with dynamic card distribution effects, hint generation, and audio feedback.
-
 ## Education
 
 ### The Hong Kong University of Science and Technology
@@ -55,6 +42,19 @@ GPA: 4.00/4.00
 
 - **Berkeley Summer Sessions** | 2021.06 - 2021.08  
 GPA: 4.00/4.00
+
+## Projects
+
+* **Automated Testing of Data Visualization Libraries** | [arXiv](https://arxiv.org/abs/2607.12363)  
+  Engineered VIZDETOUR, an automated testing framework for stateful systems driven by novel endpoint-preserving mutations and automated visual oracles. Evaluated the framework across major visualization libraries (matplotlib, bokeh, and plotly) to expose deep state-management vulnerabilities. Discovered 47 previously unknown bugs, of which 39 were confirmed and 18 were fixed.
+* **Uncovering Causal Relationships in Co-location Patterns** | [UROP Proceedings 2021-22](https://ebookshelf.ust.hk/flippingbook/G22866/138/) | [Short Paper](https://dl.acm.org/doi/abs/10.1145/3589132.3628373)  
+  Proposed a scalable framework for mining causal relationships among co-location patterns using Granger causality. Designed an algorithm that approximates direct causes from Granger causes using unique causal information, addressing limited use of temporal information in prior causal-mining models. Evaluated the approach on real-world datasets.
+* **Language-Guided Dense Prediction for Scene Understanding** | [UROP Proceedings 2022-23](https://ebookshelf.ust.hk/flippingbook/G23142/138/)  
+  Proposed OpenCLIP, a CLIP-guided approach for open-world semantic segmentation, to recognize novel classes without pixel-level annotations. Addressed the class bias of incremental learning by leveraging the semantic representations of CLIP image and text encoders.
+* **JoJo Manga Style Transfer Model** | [Report](https://williamlus.github.io/files/COMP4471_Final_Report.pdf) | [Demo](https://williamlus.github.io/COMP4471/index.html)  
+  Engineered and trained a generative image-to-image translation model using CartoonGAN to stylize real-world video frames into the distinctive high-contrast art style of JoJo's Bizarre Adventure. Preprocessed and aligned 18,000+ CelebA human face photos with 4,000 face-cropped anime frames, applying Canny edge-detection and Gaussian smoothing for edge-promoting adversarial loss.
+* **Multiplayer Dou Dizhu (Landlord) Game** | [GitHub](https://github.com/williamlus/COMP2012H_Project)  
+  Architected a full-stack, multi-player Dou Dizhu game in C++ using Qt, featuring integrated GUI elements, automated AI players, and real-time multiplayer support via TCP sockets. Implemented rule-based AI heuristics for strategic hand evaluation, alongside an event-driven user interface complete with dynamic card distribution effects, hint generation, and audio feedback.
 
 ## Selected Coursework
 
