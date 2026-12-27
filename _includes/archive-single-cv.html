@@ -1,42 +1,9 @@
-{% include base_path %}
-
-{% if post.header.teaser %}
-  {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-{% else %}
-  {% assign teaser = site.teaser %}
-{% endif %}
-
-{% if post.id %}
-  {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% else %}
-  {% assign title = post.title %}
-{% endif %}
-
-<div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <li>
-    {% if include.type == "grid" and teaser %}
-      <div class="archive__item-teaser">
-        <img src=
-          {% if teaser contains "://" %}
-            "{{ teaser }}"
-          {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="">
-      </div>
-    {% endif %}
-    <h3 class="archive__item-title" itemprop="headline">
-      {% if post.link %}
-        <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
-      {% else %}
-        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
-      {% endif %}
-    </h3>
-    {% if post.read_time %}
-      <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
-    {% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p> {% endif %}
-    </li>
- </article>
-</div>
+{%- if site.url -%}{%- assign base_path = site.url | append: site.baseurl -%}{%- else -%}{%- assign base_path = site.github.url -%}{%- endif -%}
+{%- if post.id -%}{%- assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip -%}{%- else -%}{%- assign title = post.title -%}{%- endif -%}
+{%- if post.paperurl -%}{%- assign target_url = post.paperurl -%}{%- assign is_external = true -%}{%- elsif post.link -%}{%- assign target_url = post.link -%}{%- assign is_external = true -%}{%- else -%}{%- assign target_url = base_path | append: post.url -%}{%- assign is_external = false -%}{%- endif -%}
+<li class="pub-item" itemscope itemtype="http://schema.org/ScholarlyArticle">
+<span class="pub-item__title" itemprop="headline"><a href="{{ target_url }}"{% if is_external %} target="_blank" rel="noopener noreferrer"{% else %} rel="permalink"{% endif %}>{{ title }}</a></span><br>
+{% if post.authors %}<span class="pub-item__authors">{{ post.authors }}</span><br>{% endif %}
+{% if post.venue_display %}<span class="pub-item__venue">{{ post.venue_display }}</span>{% if post.paperurl %} [<a class="pub-item__link" href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">{{ post.paperurl_label | default: "Paper" }}</a>]{% endif %}{% elsif post.venue and post.citation %}<span class="pub-item__venue">{{ post.citation }}</span>{% endif %}{% if post.highlight %}<br>
+<span class="pub-item__highlight">{{ post.highlight }}</span>{% endif %}
+</li>
