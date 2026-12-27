@@ -9,7 +9,7 @@ redirect_from:
 
 I am Weiqi (William) Lu, a fourth-year Ph.D. candidate in [CASTLE (Code AnalysiS, Testing and LEarning) Lab](https://castlelab.github.io/) at [The Hong Kong University of Science and Technology](https://hkust.edu.hk/) (HKUST), supervised by [Prof. S. C. Cheung](https://www.cse.ust.hk/~scc/) (IEEE Fellow, Chair Professor) and [Prof. Yongqiang Tian](https://yqtian.com/) (Monash University), and supported by the [Hong Kong PhD Fellowship Scheme (HKPFS)](https://cerg1.ugc.edu.hk/hkpfs/index.html). Prior to this, I earned my B.Sc. in Computer Science and Mathematics at HKUST.
 
-My research focuses on **software engineering**, particularly the **algorithmic search, pattern recognition, and anomaly detection in data analytics systems**. I am interested in combining mathematical modeling, theory and algorithms, and engineering practice to improve the quality and reliability of data-driven systems. Additionally, I enjoy exploring mathematics and machine learning, with a specific interest in artificial intelligence for software engineering (**AI4SE**) and large language models for software engineering (**LLM4SE**).
+My research focuses on **software engineering**, aiming to improve the **correctness and reliability of complex modern software systems**. My Ph.D. work centers on **automated testing of data visualization libraries** at the intersection of **SE/PL, VIS/HCI, and AI/CV**, combining semantic modeling, metamorphic transformations, and visual oracles. More broadly, I am interested in **LLM-based testing, code generation, and maintaining AI-generated codebases**, as well as applying **constraint solving and formal reasoning** to compilers, scientific computing, and machine learning systems.
 
 ## Publications
 
